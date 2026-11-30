@@ -1,7 +1,15 @@
 {
-  "gerado_em": "2026-11-27T08:03:26-03:00",
+  "gerado_em": "2026-11-30T20:11:55-03:00",
   "versao": 1,
   "relatorios": [
+    {
+      "area": "tributario-fiscal",
+      "titulo": "Radar Tributário & Fiscal — 23 a 30/11/2026",
+      "data": "2026-11-30",
+      "edicao": 16,
+      "url_md": "https://mdcadvocacia.com/content/tributario-fiscal/2026-11-30.md",
+      "itens": 12
+    },
     {
       "area": "previdenciario",
       "titulo": "Radar Previdenciário — 20 a 27/11/2026",
