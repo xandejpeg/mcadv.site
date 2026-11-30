@@ -58,16 +58,16 @@
       "data": "2026-11-23"
     }
   ],
-  "gerado_em": "2026-11-29T05:02:17-03:00",
+  "gerado_em": "2026-11-30T05:02:10-03:00",
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-11-29",
-    "data_extenso": "domingo, 29 de novembro de 2026",
-    "temp_atual": 18,
-    "min": 18,
-    "max": 25,
-    "condicao": "chuva fraca",
-    "prob_chuva": 92,
-    "texto": "São Paulo · domingo, 29 de novembro de 2026 · 18°C, chuva fraca · mín 18° / máx 25°"
+    "data": "2026-11-30",
+    "data_extenso": "segunda, 30 de novembro de 2026",
+    "temp_atual": 19,
+    "min": 19,
+    "max": 27,
+    "condicao": "trovoada",
+    "prob_chuva": 100,
+    "texto": "São Paulo · segunda, 30 de novembro de 2026 · 19°C, trovoada · mín 19° / máx 27°"
   }
 }
