@@ -2,6 +2,27 @@
   "versao": 1,
   "manchetes": [
     {
+      "titulo": "Negociação coletiva deve guiar mudanças no trabalho, diz ministro do TST",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2FmRDJUX3hVT0Mza3pMSV9WQ0JIUFFwc2c2SHh6Y1c2bUFETFA5NGZoT1J2OG1CLTc4QXF4cEVMMWx0ek9WUENxeDhqRzdCVWlsanJtYXk0TEptazM4Qm9kbTBaVXlIQ0RsZW5kdWlxSFBFNEFDRzNFaUZNLW1hMnBNWWhfX0h1eGEtNjBVOG5kclNiREVDS2JSR0xjeGgtTHJMR0V0bjBXVWhlY244dUJR?oc=5",
+      "fonte": "Consultor Jurídico",
+      "area": "trabalhista",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Presidente do TST defende sustentações orais presenciais e destaca participação dos…",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVGFSd2d2TGRqeDhZdzlzeWpmZFBCNExJWE1NSFRFQi1fY211aG9VRkFEMmJfRWZnV3o5RmROM04xX1ljbkVBSjNDcmNLWjdTSjVUczBteDRreHJXNmN0LU9STHNIR19qcVF0VUUyOUNkQ3lWd3FITGtiRzYydWhfUTV5Y1ZoSjlWQktFaGRsTXpKRVR3Q1U4TjRuZWQ3RWVHVkYtR2N0NUczUUozOVJuekNGVXdGOElocDRPZVVYaW9mQ2VCb09TT0paVzRyVDdqRHV1akRXQ3ZOV2s?oc=5",
+      "fonte": "Portal Juristas",
+      "area": "trabalhista",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Transcol: passageiros ficam reféns de nova paralisação e sindicato desafia decisão da…",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGhVM0FPWmM0V0w3ZTdfa3VfcUFTdkotamY5Y2FTRUgtMU5qazd2U01YajA4bHc1WC1EcFBhSEZZN1B1VWpqcEwzYkoydUF6RGxYdUdzS2ZpYjc5aWtkSFRNcWtLVElvNjdLRk92V21CMkFRMW4xVzZTcWt0a2F4SUlRVGtpZ2pBTDJnMEI0dXhuSjQzRDlLWm9hMS1NaDgtZmdUSFliWkV2YUwxcHk2WDVWY1oyTnRpdHRZMHh5ZjdPOF9aRDNBRUNGLXJNdw?oc=5",
+      "fonte": "Grafitti News",
+      "area": "trabalhista",
+      "data": "2026-12-02"
+    },
+    {
       "titulo": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEtINnBWV2VCdzNOeF93WEU4WGFoMmFBVGFhdzFjWmFfTFFyUTZDdTI1akZPZXV5UEV5VXN1U2xiZmJLU1RyclhsY3hQWTF1aGc0M2xtNkpEelBjNWh5Rk9PVndEdjJYd0JQVDRXQjVzOF9GcEVyeUF3ZUs0bUtXbVBOVTBWYkh6blZUWUtQRFNMNE9ndF9ZQlVNV0NkSlBsckhycFg4WUROeDEta3BQd0ozY0lvVVpO?oc=5",
       "fonte": "JOTA Info",
@@ -16,24 +37,10 @@
       "data": "2026-11-30"
     },
     {
-      "titulo": "Saneamento básico: Os desafios da reforma tributária e da segurança jurídica nas…",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXRjcmN0SHFmOFJBMU5kclgyb2ZGUjY4T0thc19UbUkwakw4dHhGNDBaVEdtSGZ4VjZMRXJNa25xVGNmSHQwNkNyaTJsX3M3T3g4NkhTN2RORmt4TktnTVMweWphN2tKRnhvOU5ndG9jYll3VUhxSnJ6VEdidzV5X0JzR2lSdmp2dHFiNEZDbkROWUdNR2dpbUhyYmszb2NLckRoUjl2U0o4Zw?oc=5",
-      "fonte": "Migalhas",
-      "area": "tributario-fiscal",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "STF e STJ começam a desenhar sistema para julgamentos do IBS e CBS",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORHNCOXJyNkJ0NG9hU2tuejBaYWFzYm81UGNpUnNrVlRPcExiZ2hOOWxkcVpNSlQ0MU9qT2c1S3V5SDk5eDMxTlRwOGo1QTFMb0w1MDNuNjg4QkpZc09BbU9rYU5MM3d4QmFNWGJFRU9UcngtdjRUUFZNSlo4ZnRvdi1DTnVubElGbnkybWxHeTVyeHF2bU9LSzV5ZnJpNnA1Snc5UjRoVUw0TU1JSFBmeTRjUGJfN1U4YTZQV01lNnF1YWEz0gHTAUFVX3lxTFA2d1J1QjlheWNEYTZYUm4wNUZ4Nk9lVVdyRlU5ek85MnlacURYbk9TeDY0YXREMlNGVFpTWTZYN2p1anBBZF9zZWJvakJzX3NqdFJaRHJQRE5MOGlETVB4aEVaZzFidENhYzhyWkZwZUY4c2NvYmhVM2NHYWlVMDAwMHVWRHBhMW4zSnhOZ0hUM2FCTGZWbTN0QlRDQVlEM3RUdUNEWW1heTA2N2QxN1N4eDF4Qk4zZEJheVNlbi1wQkMtYVd6aVBTWjMzTUJGWGxjb00?oc=5",
-      "fonte": "Valor Econômico",
-      "area": "tributario-fiscal",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Câmara de Campinas vota reforma da Previdência com possíveis mudanças no projeto original",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTll4Qm9aLTNIMHhObG45WFhHVUtvVXBvd2VHTUhqRmVIMHlHTzdpOThrc1hjaWNhUkQ2UWRReTdIODlPemhiSFg5dXBGOVFHRUUybF9IWnpyWTUwSEc0T0J4RnNuNlpBSVh5SDRJU3doc2ZHWGxtTFBjR3FROTBSWHQyR041RlU4WTN0bmFweGp6c3hTUzJPb3RLYWFKYk5qM3hBS2Vyd3hKVnFYcmIyaEt1WVBPc3NYeWJDMXpWMzVMaERkbTNoTlVYRWJQdFM2MGpxLXBLQ0jSAecBQVVfeXFMTVhXRzFackl5T3VfTVBaVTRtTGRXSllkdE1ONEtiTExuSUVzMFlxOTlLSGRSM013aC1zWmNpVXBZc0xJZFk5SzlaakU0bGxXMGdyTmhodHBpM05Tcmw4YkdEUnBEdjBGZXpHWmFGR3NVWjRNUlU0SU15dmtjMFh2VzduOTFPRzlEMmR4RENkVkplanFabzUxLUNPdmU2ODlVeDhEQjNPS1NJWW54Z0g2cjdCRVlmb05nQnNXX3hVUjRsRTJvVjZKeDBiN2hwbF96VGFJNEtVNjBiTmw1bFlrM3RYZ29HUVBV?oc=5",
-      "fonte": "G1",
-      "area": "previdenciario",
+      "titulo": "Câmara lança estudo sobre pejotização e desafios para proteção social do trabalhador",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblZLa2lSdngweUdpekVab29mRmExc09HWFVWSjlqMFhHVDdSZlA1NTdISUNXdEhTNWQ3LUw4MTBLUFFvSWctQlhvSkZmYkhvVjBKQnRZeEo3Y3o2VEdNUkZCcF9oME9lOVhZN2YyeHlVMXJ3Z0Fqbmd2X1NOMlN5MnhVMEZ0cTgwVVR1NGpDNkZVbTRxYnlfTUY2NUJpdEZoa05VOVhUalVTaGpoa3dTYTgtMHNVbWg3eFhRX1ZQM1RDR1d2ZTlNeVBCamxwcEFlczhNWHpwbGY?oc=5",
+      "fonte": "Portal da Câmara dos Deputados",
+      "area": "trabalhista",
       "data": "2026-11-27"
     },
     {
@@ -44,21 +51,14 @@
       "data": "2026-11-25"
     },
     {
-      "titulo": "TST limita cálculo de gratificação a valores pagos antes da reforma trabalhista",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS3d1c0QweV8wNDAybk1OTW5zTFB5YlFpeUxrV3JIdXVBa2RLNUxNMmFXcnFWRVc4VnVyWGFBZVdSVGcweUhMa2syUzBIN0VHOEU2bU9pbDNqQWktaHdvYXdiRlRtWHZ2allwZFFaVWpzdFR2YlVrX203TXZ3UlFTNjdic256aUQyRWg2ZHNVdDgwbGlmR0pLNk9SeXNsNWt0aU1UVlBGNHI3TjFfM2RpbVo2aTE?oc=5",
-      "fonte": "Consultor Jurídico",
-      "area": "trabalhista",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Conversas informais com trabalhadores não servem de prova de pejotização",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNENKWklHR0xVa2hFdzFER3FZTEo4UnoyQ3J2RTZHOG00NkxPNE90dGFMZ1BFR0pYdHNQbmxFOU8tcXFVc3czNjBhc1pzWnlsSEJJZGpFd3UwVElEWHByLWF0WmtBd2tZaEt0aUROZ1pQNzVvZmEtU2M3V3IzcmQ4eXFDQllvWjhINWkwV0RvcEZVWUNyNzNPb2ZSVGRMV2dNLXA5c21nNlZPekk?oc=5",
-      "fonte": "Consultor Jurídico",
-      "area": "trabalhista",
-      "data": "2026-11-19"
+      "titulo": "STJ vai definir incidência de contribuição previdenciária sobre horário de almoço",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVTNjVjNoQTZZRmN5U3plMmJPYkJkSllJbV90SHJ2VGVxdnhpVzJVbHMwRDJ6c3N4RlJWc3JQbWdTaV85czl1U3pMZjFGREhzLXItYmdmLVBlNkF4b2NGWVJBX1BudjM2YXFYdTFKN1FEeXhsczhxRHhOaDAzamFZR3lkSDNVUkVZZWxmcHZpQmlXSHhEQktyV214dkpkdDl1eVJ4dVFNOHd4MjFQY1I4UGtSMHQ?oc=5",
+      "fonte": "JOTA Info",
+      "area": "previdenciario",
+      "data": "2026-11-24"
     }
   ],
-  "gerado_em": "2026-12-02T05:02:23-03:00",
+  "gerado_em": "2026-12-02T20:11:46-03:00",
   "clima": {
     "cidade": "São Paulo",
     "data": "2026-12-02",
