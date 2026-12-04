@@ -2,6 +2,41 @@
   "versao": 1,
   "manchetes": [
     {
+      "titulo": "Com mudança, Câmara aprova em primeira votação reforma da Previdência de Piracicaba",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWW1NY1NJNWd2TnpDYlVsa3VEcThmS183V2JYSVU3TUJoNkNTYlVPVkNQcEZEalhIa2xQMmxDUElmWjQtcm1lTHJmd3lpTGt6cElrOGdwY3dXMmw3NXNXUkYwT2szVkViTHBMRVVZVnhheEJrU3JzZ3ZuVWV1NjhFMlVmWEFWYzZFdEVzQksxaDNicGNseEFBN0tHLVo1aXJBNllzRS1pZHhhY3k2LXVhdVZUNGJMTFBTX3lDaUtVWl94S1ZtY1M0S1daUm42RzR2YS1N0gHiAUFVX3lxTFB4eTlWWkZjOXgxdXJlZ2I1TUVjUzZ6dFR4YWNKNV9BM296WHJXNzJvdThVX1RhQ1pmMHV1TjBzOFNhN3I5UGU4dHI1MFVna0loNS1RdVdWOFdGdHZkQTRRVEdVcXIwVGY5dnpqcldvSFlpdjRQSGpIZzd0U0NRRzZBZ01QMThWSmFqZDN0RUtCb19zaWxUSnQydlBHXzgyZGhianQ5eFN4MU9vQUJuX1Y1T2M2N19ucU9mOUcyOUp2czJIOEN2NjNOdEVJNElIS3o2Z192ZVNsZkRiUTFMNzJOeGc?oc=5",
+      "fonte": "G1",
+      "area": "previdenciario",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "STJ limita prazo de revisão da aposentadoria do INSS; entenda",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYW91d1JiWmtmWjNTU0J6RFR5c0V0Nm1xbldFaUpYZm95X1lOVzFjZk56VWtsZVRRRkpBOTYzUFdsVkw0OHhKUk1ZUHkzVlJwOXRZcE5lR1EyTGl6VnljYm4zMEJ1aTJNS1lTMG1teGY2S1c0TUw2WHJNLXljQWstRFdQQnV0NmxGcUVVT2JJR3hwbzlkQ09XcmRiNDBabmp6eXJRSmw0enpMbElJZVJRcm5n?oc=5",
+      "fonte": "Folha de S.Paulo",
+      "area": "previdenciario",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de…",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNYzVoMUFMdkRqRURBMGF6Z2dFMnM3MHltUXJhWGpXYVhFSDI2d2pTUDk2YWJoNkc5eGZmSW5CX0UycTRRU1BiSWtPQ0xmUm9rRGxidWZOdmhqTzk4WTdTbUhVU3VrVnNPMWNqX2FvVHk4ZkxBMVFNYzFRQklSS0pxdGE5bEdBYmNhdmt0VWtpRXlURjQ0dy1BNC0xZUtVNkcyUG9oVHNWcTN0WjNJNVp6aVh5TjZ4djB3NW5QeXhPLVp4VzNLRG4xNG5wc3cxZi1xTUxYa1lkaVZZb1ZFeGZTZXNkWVYzZl9YMUpxWkh6MWplUTFQdnEzcGZudll5THY0cEQtaXNKSDd3RkpVT0N2dlo2cXUzTVJYTlpNbThxRXhITlVkOGM3aXlEcGRkQjg3ZlhRRU9R?oc=5",
+      "fonte": "GOV.BR",
+      "area": "tributario-fiscal",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "BPC garante proteção social e renda a pessoas com deficiência — Instituto Nacional do…",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemp1THBCbjlTWVVmWV9hS1prQkVuLVFEQjliUndYQ2RBb3VudlpET1EwakZ6c2p6UURuRlNuNG53Ti1DYTNwZE5mLTBaY2hEak56dlZKX0dSVDl0eHQ2U1ZvSGhKS3JubDY4RGx6UzlhaS1wUTh4TzRsQnVoMHBXRzJualY5T0RkaGhUYW9RMGQwSEt0T1Bqc1I3X0prM2hQX3JHYTV0NjBrVHpOanc?oc=5",
+      "fonte": "GOV.BR",
+      "area": "previdenciario",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e…",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZlV5TzNqS2JXbzZvS0tHVHloMVhkMW00S1ZXQlo4a2NKa1dkeGl3UUlvVDB1SGRrY0c5RVhXaGhtMkhnYTFPZkFzelF5SFNxemRRWERJWlFYdmwzbE5adkNFQU11anE4b1dBWV9ldlJqZ3h4bmEzWm03X3JPRldSTEV5bmlkQ1lpeWxNZGxRWVJXS3RnMHk4WTlwY1d4X1doS1hXN0w4QVktQzAxbzUwNWtxRmtmQVNsS1hpblZ2OE1tTkJNaDFjUmhURENZY1VJbFhEOU16Vm5taVVjVXB2OG12NXpRUV9EbFlVbmhJM0x2RmkwU1h5WDJLMUFkODMwNVVha2hLM3ZjYW5KblYwWTZXMEFYZWxsX1EzclhIRk9nalBRT2I1WXFB?oc=5",
+      "fonte": "GOV.BR",
+      "area": "tributario-fiscal",
+      "data": "2026-12-02"
+    },
+    {
       "titulo": "Negociação coletiva deve guiar mudanças no trabalho, diz ministro do TST",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2FmRDJUX3hVT0Mza3pMSV9WQ0JIUFFwc2c2SHh6Y1c2bUFETFA5NGZoT1J2OG1CLTc4QXF4cEVMMWx0ek9WUENxeDhqRzdCVWlsanJtYXk0TEptazM4Qm9kbTBaVXlIQ0RsZW5kdWlxSFBFNEFDRzNFaUZNLW1hMnBNWWhfX0h1eGEtNjBVOG5kclNiREVDS2JSR0xjeGgtTHJMR0V0bjBXVWhlY244dUJR?oc=5",
       "fonte": "Consultor Jurídico",
@@ -9,32 +44,11 @@
       "data": "2026-12-02"
     },
     {
-      "titulo": "Presidente do TST defende sustentações orais presenciais e destaca participação dos…",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVGFSd2d2TGRqeDhZdzlzeWpmZFBCNExJWE1NSFRFQi1fY211aG9VRkFEMmJfRWZnV3o5RmROM04xX1ljbkVBSjNDcmNLWjdTSjVUczBteDRreHJXNmN0LU9STHNIR19qcVF0VUUyOUNkQ3lWd3FITGtiRzYydWhfUTV5Y1ZoSjlWQktFaGRsTXpKRVR3Q1U4TjRuZWQ3RWVHVkYtR2N0NUczUUozOVJuekNGVXdGOElocDRPZVVYaW9mQ2VCb09TT0paVzRyVDdqRHV1akRXQ3ZOV2s?oc=5",
-      "fonte": "Portal Juristas",
-      "area": "trabalhista",
+      "titulo": "INSS disponibiliza 320 vagas para perícia médica em Araguaína, no norte do Tocantins",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORzRNVmctOWd0QTlYY01uWW1Id1AwMnhTeGU3VUxTTHBWOV8wR3BZVW5acjNmcW5ZMGFTM0JUUmotRFR0Y1JTYzV3ckNEcWs0NWlueU43OURnRzBLV0dZcXNDYzhXcXB6MW9xSlBqYnVwdEg2clVpaFVzMTZqWVZ6dmFmLVlmTE5EV2lwNWNuLUptVVpyVDdJeW1wbWE1NmU4MW80M0tDY0pZSEFnRk1TNjRKZFo0MjBSM0l0dW10aw?oc=5",
+      "fonte": "GOV.BR",
+      "area": "previdenciario",
       "data": "2026-12-02"
-    },
-    {
-      "titulo": "Transcol: passageiros ficam reféns de nova paralisação e sindicato desafia decisão da…",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGhVM0FPWmM0V0w3ZTdfa3VfcUFTdkotamY5Y2FTRUgtMU5qazd2U01YajA4bHc1WC1EcFBhSEZZN1B1VWpqcEwzYkoydUF6RGxYdUdzS2ZpYjc5aWtkSFRNcWtLVElvNjdLRk92V21CMkFRMW4xVzZTcWt0a2F4SUlRVGtpZ2pBTDJnMEI0dXhuSjQzRDlLWm9hMS1NaDgtZmdUSFliWkV2YUwxcHk2WDVWY1oyTnRpdHRZMHh5ZjdPOF9aRDNBRUNGLXJNdw?oc=5",
-      "fonte": "Grafitti News",
-      "area": "trabalhista",
-      "data": "2026-12-02"
-    },
-    {
-      "titulo": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEtINnBWV2VCdzNOeF93WEU4WGFoMmFBVGFhdzFjWmFfTFFyUTZDdTI1akZPZXV5UEV5VXN1U2xiZmJLU1RyclhsY3hQWTF1aGc0M2xtNkpEelBjNWh5Rk9PVndEdjJYd0JQVDRXQjVzOF9GcEVyeUF3ZUs0bUtXbVBOVTBWYkh6blZUWUtQRFNMNE9ndF9ZQlVNV0NkSlBsckhycFg4WUROeDEta3BQd0ozY0lvVVpO?oc=5",
-      "fonte": "JOTA Info",
-      "area": "tributario-fiscal",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Carf mantém multas de imposto de renda retido na fonte contra empresa de Ciro Nogueira",
-      "url": "https://www.jota.info/tributos/carf-mantem-multas-de-imposto-de-renda-retido-na-fonte-contra-empresa-de-ciro-nogueira",
-      "fonte": "jota.info",
-      "area": "tributario-fiscal",
-      "data": "2026-11-30"
     },
     {
       "titulo": "Câmara lança estudo sobre pejotização e desafios para proteção social do trabalhador",
@@ -42,23 +56,9 @@
       "fonte": "Portal da Câmara dos Deputados",
       "area": "trabalhista",
       "data": "2026-11-27"
-    },
-    {
-      "titulo": "Auxílio-acidente após a alta do auxílio-doença: O direito que o INSS não concede de ofício",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJMUVFzNVBrOG1iYnRhcVRaM0tQNUlYTVhkb2tPbkZoNXZVNmluWHIwQVcwNlhUUTlaNmZSa2tvWG5SV1hrd0wtcnV6V05LWmJENjNaaXRXdkdDY0lzRk9nVHZzTk1wSjBjakVTZWN2WU5maHdHT0N2XzBjNFphZzJ2MldCdnVJQ3RadzJMUXpwdGpkdWVzdWdBRzNZSUI3eU9yMTlR?oc=5",
-      "fonte": "Migalhas",
-      "area": "previdenciario",
-      "data": "2026-11-25"
-    },
-    {
-      "titulo": "STJ vai definir incidência de contribuição previdenciária sobre horário de almoço",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVTNjVjNoQTZZRmN5U3plMmJPYkJkSllJbV90SHJ2VGVxdnhpVzJVbHMwRDJ6c3N4RlJWc3JQbWdTaV85czl1U3pMZjFGREhzLXItYmdmLVBlNkF4b2NGWVJBX1BudjM2YXFYdTFKN1FEeXhsczhxRHhOaDAzamFZR3lkSDNVUkVZZWxmcHZpQmlXSHhEQktyV214dkpkdDl1eVJ4dVFNOHd4MjFQY1I4UGtSMHQ?oc=5",
-      "fonte": "JOTA Info",
-      "area": "previdenciario",
-      "data": "2026-11-24"
     }
   ],
-  "gerado_em": "2026-12-04T05:01:54-03:00",
+  "gerado_em": "2026-12-04T08:03:30-03:00",
   "clima": {
     "cidade": "São Paulo",
     "data": "2026-12-04",

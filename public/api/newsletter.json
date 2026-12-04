@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-02T20:11:46-03:00",
+  "gerado_em": "2026-12-04T08:03:30-03:00",
   "versao": 1,
-  "data": "2026-12-02",
-  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-02.md",
+  "data": "2026-12-04",
+  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-04.md",
   "relatorios": [
     {
       "area": "tributario-fiscal",
@@ -18,20 +18,20 @@
     },
     {
       "area": "previdenciario",
-      "titulo": "Radar Previdenciário — 20 a 27/11/2026",
-      "data": "2026-11-27",
-      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-11-27.md"
+      "titulo": "Radar Previdenciário — 27/11/2026 a 04/12/2026",
+      "data": "2026-12-04",
+      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-12-04.md"
     }
   ],
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-02",
-    "data_extenso": "quarta, 2 de dezembro de 2026",
-    "temp_atual": 20,
-    "min": 20,
-    "max": 29,
-    "condicao": "trovoada",
-    "prob_chuva": 90,
-    "texto": "São Paulo · quarta, 2 de dezembro de 2026 · 20°C, trovoada · mín 20° / máx 29°"
+    "data": "2026-12-04",
+    "data_extenso": "sexta, 4 de dezembro de 2026",
+    "temp_atual": 15,
+    "min": 15,
+    "max": 22,
+    "condicao": "garoa fraca",
+    "prob_chuva": 16,
+    "texto": "São Paulo · sexta, 4 de dezembro de 2026 · 15°C, garoa fraca · mín 15° / máx 22°"
   }
 }
