@@ -58,16 +58,16 @@
       "data": "2026-11-24"
     }
   ],
-  "gerado_em": "2026-12-03T05:02:25-03:00",
+  "gerado_em": "2026-12-04T05:01:54-03:00",
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-03",
-    "data_extenso": "quinta, 3 de dezembro de 2026",
-    "temp_atual": 19,
-    "min": 16,
+    "data": "2026-12-04",
+    "data_extenso": "sexta, 4 de dezembro de 2026",
+    "temp_atual": 15,
+    "min": 15,
     "max": 22,
-    "condicao": "pancadas de chuva fracas",
-    "prob_chuva": 96,
-    "texto": "São Paulo · quinta, 3 de dezembro de 2026 · 19°C, pancadas de chuva fracas · mín 16° / máx 22°"
+    "condicao": "garoa fraca",
+    "prob_chuva": 16,
+    "texto": "São Paulo · sexta, 4 de dezembro de 2026 · 15°C, garoa fraca · mín 15° / máx 22°"
   }
 }
