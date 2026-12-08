@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-07T05:01:44-03:00",
+  "gerado_em": "2026-12-08T05:02:28-03:00",
   "cidade": "São Paulo",
-  "data": "2026-12-07",
-  "data_extenso": "segunda, 7 de dezembro de 2026",
+  "data": "2026-12-08",
+  "data_extenso": "terça, 8 de dezembro de 2026",
   "temp_atual": 19,
   "min": 19,
-  "max": 26,
-  "condicao": "trovoada",
-  "prob_chuva": 90,
-  "texto": "São Paulo · segunda, 7 de dezembro de 2026 · 19°C, trovoada · mín 19° / máx 26°"
+  "max": 27,
+  "condicao": "pancadas de chuva fracas",
+  "prob_chuva": 87,
+  "texto": "São Paulo · terça, 8 de dezembro de 2026 · 19°C, pancadas de chuva fracas · mín 19° / máx 27°"
 }
