@@ -1,7 +1,15 @@
 {
-  "gerado_em": "2026-12-07T20:11:24-03:00",
+  "gerado_em": "2026-12-09T20:09:25-03:00",
   "versao": 1,
   "relatorios": [
+    {
+      "area": "trabalhista",
+      "titulo": "Radar Trabalhista — 02 a 09/12/2026",
+      "data": "2026-12-09",
+      "edicao": 17,
+      "url_md": "https://mdcadvocacia.com/content/trabalhista/2026-12-09.md",
+      "itens": 12
+    },
     {
       "area": "tributario-fiscal",
       "titulo": "Radar Tributário & Fiscal — 30/11/2026 a 07/12/2026",

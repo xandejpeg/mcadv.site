@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-07T20:11:25-03:00",
+  "gerado_em": "2026-12-09T20:09:25-03:00",
   "versao": 1,
-  "data": "2026-12-07",
-  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-07.md",
+  "data": "2026-12-09",
+  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-09.md",
   "relatorios": [
     {
       "area": "tributario-fiscal",
@@ -12,9 +12,9 @@
     },
     {
       "area": "trabalhista",
-      "titulo": "Radar Trabalhista — 25/11/2026 a 02/12/2026",
-      "data": "2026-12-02",
-      "url_md": "https://mdcadvocacia.com/content/trabalhista/2026-12-02.md"
+      "titulo": "Radar Trabalhista — 02 a 09/12/2026",
+      "data": "2026-12-09",
+      "url_md": "https://mdcadvocacia.com/content/trabalhista/2026-12-09.md"
     },
     {
       "area": "previdenciario",
@@ -25,13 +25,13 @@
   ],
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-07",
-    "data_extenso": "segunda, 7 de dezembro de 2026",
-    "temp_atual": 19,
-    "min": 19,
-    "max": 26,
-    "condicao": "trovoada",
-    "prob_chuva": 90,
-    "texto": "São Paulo · segunda, 7 de dezembro de 2026 · 19°C, trovoada · mín 19° / máx 26°"
+    "data": "2026-12-09",
+    "data_extenso": "quarta, 9 de dezembro de 2026",
+    "temp_atual": 18,
+    "min": 18,
+    "max": 28,
+    "condicao": "pancadas de chuva fracas",
+    "prob_chuva": 99,
+    "texto": "São Paulo · quarta, 9 de dezembro de 2026 · 18°C, pancadas de chuva fracas · mín 18° / máx 28°"
   }
 }
