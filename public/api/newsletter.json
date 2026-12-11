@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-09T20:09:25-03:00",
+  "gerado_em": "2026-12-11T08:04:15-03:00",
   "versao": 1,
-  "data": "2026-12-09",
-  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-09.md",
+  "data": "2026-12-11",
+  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-11.md",
   "relatorios": [
     {
       "area": "tributario-fiscal",
@@ -18,20 +18,20 @@
     },
     {
       "area": "previdenciario",
-      "titulo": "Radar Previdenciário — 27/11/2026 a 04/12/2026",
-      "data": "2026-12-04",
-      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-12-04.md"
+      "titulo": "Radar Previdenciário — 04 a 11/12/2026",
+      "data": "2026-12-11",
+      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-12-11.md"
     }
   ],
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-09",
-    "data_extenso": "quarta, 9 de dezembro de 2026",
-    "temp_atual": 18,
-    "min": 18,
+    "data": "2026-12-11",
+    "data_extenso": "sexta, 11 de dezembro de 2026",
+    "temp_atual": 20,
+    "min": 20,
     "max": 28,
-    "condicao": "pancadas de chuva fracas",
-    "prob_chuva": 99,
-    "texto": "São Paulo · quarta, 9 de dezembro de 2026 · 18°C, pancadas de chuva fracas · mín 18° / máx 28°"
+    "condicao": "trovoada",
+    "prob_chuva": 92,
+    "texto": "São Paulo · sexta, 11 de dezembro de 2026 · 20°C, trovoada · mín 20° / máx 28°"
   }
 }

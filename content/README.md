@@ -44,6 +44,7 @@
 
 ## previdenciario
 
+- **11/12/2026** — [Radar Previdenciário — 04 a 11/12/2026](previdenciario/2026-12-11.md) · 11 itens
 - **04/12/2026** — [Radar Previdenciário — 27/11/2026 a 04/12/2026](previdenciario/2026-12-04.md) · 12 itens
 - **27/11/2026** — [Radar Previdenciário — 20 a 27/11/2026](previdenciario/2026-11-27.md) · 12 itens
 - **20/11/2026** — [Radar Previdenciário — 13 a 20/11/2026](previdenciario/2026-11-20.md) · 12 itens

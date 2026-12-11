@@ -1,7 +1,15 @@
 {
-  "gerado_em": "2026-12-09T20:09:25-03:00",
+  "gerado_em": "2026-12-11T08:04:15-03:00",
   "versao": 1,
   "relatorios": [
+    {
+      "area": "previdenciario",
+      "titulo": "Radar Previdenciário — 04 a 11/12/2026",
+      "data": "2026-12-11",
+      "edicao": 18,
+      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-12-11.md",
+      "itens": 11
+    },
     {
       "area": "trabalhista",
       "titulo": "Radar Trabalhista — 02 a 09/12/2026",
