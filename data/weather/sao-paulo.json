@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-12T05:02:03-03:00",
+  "gerado_em": "2026-12-13T05:02:10-03:00",
   "cidade": "São Paulo",
-  "data": "2026-12-12",
-  "data_extenso": "sábado, 12 de dezembro de 2026",
-  "temp_atual": 20,
-  "min": 20,
-  "max": 28,
+  "data": "2026-12-13",
+  "data_extenso": "domingo, 13 de dezembro de 2026",
+  "temp_atual": 19,
+  "min": 19,
+  "max": 29,
   "condicao": "trovoada",
-  "prob_chuva": 99,
-  "texto": "São Paulo · sábado, 12 de dezembro de 2026 · 20°C, trovoada · mín 20° / máx 28°"
+  "prob_chuva": 84,
+  "texto": "São Paulo · domingo, 13 de dezembro de 2026 · 19°C, trovoada · mín 19° / máx 29°"
 }
