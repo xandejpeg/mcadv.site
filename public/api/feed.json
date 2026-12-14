@@ -1,7 +1,15 @@
 {
-  "gerado_em": "2026-12-11T08:04:15-03:00",
+  "gerado_em": "2026-12-14T20:12:54-03:00",
   "versao": 1,
   "relatorios": [
+    {
+      "area": "tributario-fiscal",
+      "titulo": "Radar Tributário & Fiscal — 07 a 14/12/2026",
+      "data": "2026-12-14",
+      "edicao": 18,
+      "url_md": "https://mdcadvocacia.com/content/tributario-fiscal/2026-12-14.md",
+      "itens": 12
+    },
     {
       "area": "previdenciario",
       "titulo": "Radar Previdenciário — 04 a 11/12/2026",
@@ -408,14 +416,6 @@
       "data": "2026-08-25",
       "edicao": 1,
       "url_md": "https://mdcadvocacia.com/content/trabalhista/2026-08-25.md",
-      "itens": 12
-    },
-    {
-      "area": "previdenciario",
-      "titulo": "Radar Previdenciário — 18 a 25/08/2026",
-      "data": "2026-08-25",
-      "edicao": 1,
-      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-08-25.md",
       "itens": 12
     }
   ]

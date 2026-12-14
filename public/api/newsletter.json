@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-11T08:04:15-03:00",
+  "gerado_em": "2026-12-14T20:12:54-03:00",
   "versao": 1,
-  "data": "2026-12-11",
-  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-11.md",
+  "data": "2026-12-14",
+  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-14.md",
   "relatorios": [
     {
       "area": "tributario-fiscal",
-      "titulo": "Radar Tributário & Fiscal — 30/11/2026 a 07/12/2026",
-      "data": "2026-12-07",
-      "url_md": "https://mdcadvocacia.com/content/tributario-fiscal/2026-12-07.md"
+      "titulo": "Radar Tributário & Fiscal — 07 a 14/12/2026",
+      "data": "2026-12-14",
+      "url_md": "https://mdcadvocacia.com/content/tributario-fiscal/2026-12-14.md"
     },
     {
       "area": "trabalhista",
@@ -25,13 +25,13 @@
   ],
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-11",
-    "data_extenso": "sexta, 11 de dezembro de 2026",
-    "temp_atual": 20,
-    "min": 20,
-    "max": 28,
+    "data": "2026-12-14",
+    "data_extenso": "segunda, 14 de dezembro de 2026",
+    "temp_atual": 21,
+    "min": 21,
+    "max": 32,
     "condicao": "trovoada",
-    "prob_chuva": 92,
-    "texto": "São Paulo · sexta, 11 de dezembro de 2026 · 20°C, trovoada · mín 20° / máx 28°"
+    "prob_chuva": 63,
+    "texto": "São Paulo · segunda, 14 de dezembro de 2026 · 21°C, trovoada · mín 21° / máx 32°"
   }
 }

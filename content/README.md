@@ -4,6 +4,7 @@
 
 ## tributario-fiscal
 
+- **14/12/2026** — [Radar Tributário & Fiscal — 07 a 14/12/2026](tributario-fiscal/2026-12-14.md) · 12 itens
 - **07/12/2026** — [Radar Tributário & Fiscal — 30/11/2026 a 07/12/2026](tributario-fiscal/2026-12-07.md) · 12 itens
 - **30/11/2026** — [Radar Tributário & Fiscal — 23 a 30/11/2026](tributario-fiscal/2026-11-30.md) · 12 itens
 - **23/11/2026** — [Radar Tributário & Fiscal — 16 a 23/11/2026](tributario-fiscal/2026-11-23.md) · 12 itens
