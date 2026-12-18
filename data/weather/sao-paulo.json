@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-17T05:01:36-03:00",
+  "gerado_em": "2026-12-18T05:01:43-03:00",
   "cidade": "São Paulo",
-  "data": "2026-12-17",
-  "data_extenso": "quinta, 17 de dezembro de 2026",
-  "temp_atual": 20,
-  "min": 19,
-  "max": 24,
-  "condicao": "pancadas de chuva fracas",
-  "prob_chuva": 94,
-  "texto": "São Paulo · quinta, 17 de dezembro de 2026 · 20°C, pancadas de chuva fracas · mín 19° / máx 24°"
+  "data": "2026-12-18",
+  "data_extenso": "sexta, 18 de dezembro de 2026",
+  "temp_atual": 18,
+  "min": 18,
+  "max": 29,
+  "condicao": "trovoada",
+  "prob_chuva": 98,
+  "texto": "São Paulo · sexta, 18 de dezembro de 2026 · 18°C, trovoada · mín 18° / máx 29°"
 }
