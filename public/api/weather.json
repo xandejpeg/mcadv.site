@@ -1,13 +1,13 @@
 {
-  "gerado_em": "2026-12-22T05:01:42-03:00",
+  "gerado_em": "2026-12-23T05:01:39-03:00",
   "versao": 1,
   "cidade": "São Paulo",
-  "data": "2026-12-22",
-  "data_extenso": "terça, 22 de dezembro de 2026",
-  "temp_atual": 22,
-  "min": 22,
-  "max": 34,
+  "data": "2026-12-23",
+  "data_extenso": "quarta, 23 de dezembro de 2026",
+  "temp_atual": 21,
+  "min": 21,
+  "max": 35,
   "condicao": "garoa fraca",
-  "prob_chuva": 45,
-  "texto": "São Paulo · terça, 22 de dezembro de 2026 · 22°C, garoa fraca · mín 22° / máx 34°"
+  "prob_chuva": 67,
+  "texto": "São Paulo · quarta, 23 de dezembro de 2026 · 21°C, garoa fraca · mín 21° / máx 35°"
 }
