@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-23T20:07:23-03:00",
+  "gerado_em": "2026-12-25T08:03:09-03:00",
   "versao": 1,
-  "data": "2026-12-23",
-  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-23.md",
+  "data": "2026-12-25",
+  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-25.md",
   "relatorios": [
     {
       "area": "tributario-fiscal",
@@ -18,20 +18,20 @@
     },
     {
       "area": "previdenciario",
-      "titulo": "Radar Previdenciário — 11 a 18/12/2026",
-      "data": "2026-12-18",
-      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-12-18.md"
+      "titulo": "Radar Previdenciário — 18 a 25/12/2026",
+      "data": "2026-12-25",
+      "url_md": "https://mdcadvocacia.com/content/previdenciario/2026-12-25.md"
     }
   ],
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-23",
-    "data_extenso": "quarta, 23 de dezembro de 2026",
-    "temp_atual": 21,
-    "min": 21,
-    "max": 35,
-    "condicao": "garoa fraca",
-    "prob_chuva": 67,
-    "texto": "São Paulo · quarta, 23 de dezembro de 2026 · 21°C, garoa fraca · mín 21° / máx 35°"
+    "data": "2026-12-25",
+    "data_extenso": "sexta, 25 de dezembro de 2026",
+    "temp_atual": 23,
+    "min": 23,
+    "max": 37,
+    "condicao": "garoa moderada",
+    "prob_chuva": 82,
+    "texto": "São Paulo · sexta, 25 de dezembro de 2026 · 23°C, garoa moderada · mín 23° / máx 37°"
   }
 }
