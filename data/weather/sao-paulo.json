@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-24T05:02:06-03:00",
+  "gerado_em": "2026-12-25T05:01:29-03:00",
   "cidade": "São Paulo",
-  "data": "2026-12-24",
-  "data_extenso": "quinta, 24 de dezembro de 2026",
+  "data": "2026-12-25",
+  "data_extenso": "sexta, 25 de dezembro de 2026",
   "temp_atual": 23,
   "min": 23,
-  "max": 36,
-  "condicao": "garoa fraca",
-  "prob_chuva": 55,
-  "texto": "São Paulo · quinta, 24 de dezembro de 2026 · 23°C, garoa fraca · mín 23° / máx 36°"
+  "max": 37,
+  "condicao": "garoa moderada",
+  "prob_chuva": 82,
+  "texto": "São Paulo · sexta, 25 de dezembro de 2026 · 23°C, garoa moderada · mín 23° / máx 37°"
 }
