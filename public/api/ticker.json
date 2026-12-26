@@ -58,16 +58,16 @@
       "data": "2026-12-21"
     }
   ],
-  "gerado_em": "2026-12-25T08:03:09-03:00",
+  "gerado_em": "2026-12-26T05:01:42-03:00",
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-25",
-    "data_extenso": "sexta, 25 de dezembro de 2026",
-    "temp_atual": 23,
-    "min": 23,
+    "data": "2026-12-26",
+    "data_extenso": "sábado, 26 de dezembro de 2026",
+    "temp_atual": 24,
+    "min": 24,
     "max": 37,
-    "condicao": "garoa moderada",
-    "prob_chuva": 82,
-    "texto": "São Paulo · sexta, 25 de dezembro de 2026 · 23°C, garoa moderada · mín 23° / máx 37°"
+    "condicao": "parcialmente nublado",
+    "prob_chuva": 4,
+    "texto": "São Paulo · sábado, 26 de dezembro de 2026 · 24°C, parcialmente nublado · mín 24° / máx 37°"
   }
 }
