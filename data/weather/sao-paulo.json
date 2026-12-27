@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-26T05:01:42-03:00",
+  "gerado_em": "2026-12-27T05:01:40-03:00",
   "cidade": "São Paulo",
-  "data": "2026-12-26",
-  "data_extenso": "sábado, 26 de dezembro de 2026",
-  "temp_atual": 24,
+  "data": "2026-12-27",
+  "data_extenso": "domingo, 27 de dezembro de 2026",
+  "temp_atual": 25,
   "min": 24,
-  "max": 37,
-  "condicao": "parcialmente nublado",
-  "prob_chuva": 4,
-  "texto": "São Paulo · sábado, 26 de dezembro de 2026 · 24°C, parcialmente nublado · mín 24° / máx 37°"
+  "max": 33,
+  "condicao": "trovoada",
+  "prob_chuva": 98,
+  "texto": "São Paulo · domingo, 27 de dezembro de 2026 · 25°C, trovoada · mín 24° / máx 33°"
 }
