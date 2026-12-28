@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-25T08:03:09-03:00",
+  "gerado_em": "2026-12-28T20:09:42-03:00",
   "versao": 1,
-  "data": "2026-12-25",
-  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-25.md",
+  "data": "2026-12-28",
+  "url_md": "https://mdcadvocacia.com/content/newsletter/2026-12-28.md",
   "relatorios": [
     {
       "area": "tributario-fiscal",
-      "titulo": "Radar Tributário & Fiscal — 14 a 21/12/2026",
-      "data": "2026-12-21",
-      "url_md": "https://mdcadvocacia.com/content/tributario-fiscal/2026-12-21.md"
+      "titulo": "Radar Tributário & Fiscal — 21 a 28/12/2026",
+      "data": "2026-12-28",
+      "url_md": "https://mdcadvocacia.com/content/tributario-fiscal/2026-12-28.md"
     },
     {
       "area": "trabalhista",
@@ -25,13 +25,13 @@
   ],
   "clima": {
     "cidade": "São Paulo",
-    "data": "2026-12-25",
-    "data_extenso": "sexta, 25 de dezembro de 2026",
-    "temp_atual": 23,
-    "min": 23,
-    "max": 37,
+    "data": "2026-12-28",
+    "data_extenso": "segunda, 28 de dezembro de 2026",
+    "temp_atual": 22,
+    "min": 22,
+    "max": 33,
     "condicao": "garoa moderada",
-    "prob_chuva": 82,
-    "texto": "São Paulo · sexta, 25 de dezembro de 2026 · 23°C, garoa moderada · mín 23° / máx 37°"
+    "prob_chuva": 100,
+    "texto": "São Paulo · segunda, 28 de dezembro de 2026 · 22°C, garoa moderada · mín 22° / máx 33°"
   }
 }
