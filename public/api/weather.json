@@ -1,13 +1,13 @@
 {
-  "gerado_em": "2026-12-30T05:01:39-03:00",
+  "gerado_em": "2026-12-31T05:01:41-03:00",
   "versao": 1,
   "cidade": "São Paulo",
-  "data": "2026-12-30",
-  "data_extenso": "quarta, 30 de dezembro de 2026",
+  "data": "2026-12-31",
+  "data_extenso": "quinta, 31 de dezembro de 2026",
   "temp_atual": 24,
   "min": 24,
-  "max": 36,
-  "condicao": "garoa fraca",
-  "prob_chuva": 0,
-  "texto": "São Paulo · quarta, 30 de dezembro de 2026 · 24°C, garoa fraca · mín 24° / máx 36°"
+  "max": 38,
+  "condicao": "trovoada",
+  "prob_chuva": 69,
+  "texto": "São Paulo · quinta, 31 de dezembro de 2026 · 24°C, trovoada · mín 24° / máx 38°"
 }
