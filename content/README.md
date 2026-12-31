@@ -27,6 +27,7 @@
 
 ## trabalhista
 
+- **30/12/2026** — [Radar Trabalhista — 23 a 30/12/2026](trabalhista/2026-12-30.md) · 8 itens
 - **23/12/2026** — [Radar Trabalhista — 16 a 23/12/2026](trabalhista/2026-12-23.md) · 11 itens
 - **16/12/2026** — [Radar Trabalhista — 09 a 16/12/2026](trabalhista/2026-12-16.md) · 12 itens
 - **09/12/2026** — [Radar Trabalhista — 02 a 09/12/2026](trabalhista/2026-12-09.md) · 12 itens
