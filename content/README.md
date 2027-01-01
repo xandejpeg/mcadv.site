@@ -50,6 +50,7 @@
 
 ## previdenciario
 
+- **01/01/2027** — [Radar Previdenciário — 25/12/2026 a 01/01/2027](previdenciario/2027-01-01.md) · 12 itens
 - **25/12/2026** — [Radar Previdenciário — 18 a 25/12/2026](previdenciario/2026-12-25.md) · 12 itens
 - **18/12/2026** — [Radar Previdenciário — 11 a 18/12/2026](previdenciario/2026-12-18.md) · 12 itens
 - **11/12/2026** — [Radar Previdenciário — 04 a 11/12/2026](previdenciario/2026-12-11.md) · 11 itens

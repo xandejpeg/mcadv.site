@@ -2,23 +2,51 @@
   "versao": 1,
   "manchetes": [
     {
+      "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+      "fonte": "jota.info",
+      "area": "tributario-fiscal",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Aposentadoria pelo INSS muda em 1º de janeiro: veja a idade e os pontos exigidos em 2027",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFVSa0N5OW9xbFJVdHcxWGNjMjNyd3pUQXA5MkxLd1VHVUF6NWwtTUF4OU5CeXhhTVc3NHEzcWUxV1gwMTdlWlhBMTNLNjFWajRSbVhaY2pFYnJCZVRHWnZOUGlSNkZacjQ1OUo3RHpmTG1ObGI3aGFYYWVPdGo4MGFjQlU5WmdiblVaanp3aXpyaG9KZUZxSEx5ZkdEenVZdlE?oc=5",
+      "fonte": "diariodenoticias.com.br",
+      "area": "previdenciario",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Regras da aposentadoria do INSS mudam nesta sexta-feira (1º)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFVYWENCT2dpTUROalp5NENJaG90ZmhMMlRRS0ZZTVZuaG9OMTU4dkhUVks5d0Q4T3dDMlQ4Y0tGMWg1YUliTTlRRG1kQWVsQXFTMVg2dWt4eUdVS2FWRW1JVTc5bWpLWnhPcmc3ZXdjSjYyczZUcjhtdi10c3ZXdXBRSlctVnVDZjlwbg?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "area": "previdenciario",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
+      "url": "https://www.jota.info/tributos/carf-afasta-contribuicao-previdenciaria-sobre-abono-por-adesao-a-plano-de-carreira",
+      "fonte": "jota.info",
+      "area": "tributario-fiscal",
+      "data": "2026-12-31"
+    },
+    {
+      "titulo": "Contribuição previdenciária sobre horas extras de empresas privadas",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYks1aUdqWnJ4cDdFdWJSbEhJS1l2OUxyZnJoU1pEMGRGYnF6Rkg1WHktclJPRnA4Z2lmUzFjeGpmOXQ2NUlNOEhSN2lfRExtLWJNUEk4dGpOVFVsVk5qRE5mOFI0WE9fcXJNaG9rYmhkTWxrYm9GX3pkRDJOam5FVFpSaVM4aEh5d2l5b041TG5POUUzY0FkaHZWVTBaV0hPdHlYN0h5WlJXa1NabUl5MHhEcmJZWmdSN1BlSmJfa25BZ2M2THJRZVYyWWZ0bXBHamtCLVpja3V2czg4QXBpQ2ZIeF9uZ1RDbjl1T1R0WXpkZW1sQUNURDRGRHpSVG9YREdzOFBrdmxCOV9GV1plN2RaMnEteFBnVHJDMFE1cDc?oc=5",
+      "fonte": "Superior Tribunal de Justiça",
+      "area": "previdenciario",
+      "data": "2026-12-31"
+    },
+    {
+      "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
+      "url": "https://www.jota.info/tributos/carf-afasta-contribuicao-previdenciaria-sobre-abono-por-adesao-a-plano-de-carreira",
+      "fonte": "jota.info",
+      "area": "previdenciario",
+      "data": "2026-12-31"
+    },
+    {
       "titulo": "Justiça do Trabalho garante dois dias de descanso semanal a trabalhadores de supermercado…",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUE52cllDUW9lb21adlNmTjY3QkF5MEJsQ0J1N1F6ZFh6M0FGd2hVY29WeFh3TWkteE04SjNOeXdsSzZ5ak93cG9iMHZJYkFjT3N3Q2RhajZqMTF4XzBIT0FLZllZbXA1X2otclBfSFN1UVRQX0pjYXRHblkySDdaSWRkQ1VjR3ZVS1V3bHVVRnc3UkROLTVXV3JRVzdFQy1tRG9kbWs5eDl0cWlGNy1IZ3Q5OWtUQlpoLVAyeUN4MDZSSVVpQzBZYlhRa1NtazJFRFAwQm1tMnlUeWszeGxDMk5sTUh6LTQ?oc=5",
       "fonte": "TRT8",
-      "area": "trabalhista",
-      "data": "2026-12-30"
-    },
-    {
-      "titulo": "Quem é Guilherme Boulos, que seguirá na Secretaria-Geral da Presidência no Lula 4",
-      "url": "https://www.jota.info/executivo/quem-e-guilherme-boulos-que-seguira-na-secretaria-geral-da-presidencia-no-lula-4",
-      "fonte": "jota.info",
-      "area": "trabalhista",
-      "data": "2026-12-30"
-    },
-    {
-      "titulo": "Legalidade da 'pejotização' é indiscutível",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlNKWkJ0Tzh5MDN2R3RvTUNMWFpQVjBuOXBtZWNVYTExUVNXVzQydTlfcS1ZcHlJRmVyRXZWaWlDcXNwd0hIS3o4aXdYbVl3TkJab0pPOS15Q2xuMlMzT1lqMnRLOWdrT1UtcFZ3MTI5b0FnbGl6M2FSQUI4emtNRVJ4cXNBZ3FvQmxzNDVIZ0dMUHJYWk9BSFVzNTg3d0lTODFPQ3A1a9IBtgFBVV95cUxPaE4tRjhTWlBjS2V0MXRyZkVvdVVJc0Nwb25TNTVXZVB4bm83VkZPMnJHZ0RlejBtS0VVTU5uNVgwZGQyeXJaSlUzd1VSWXdteGF4Um1ldHNPb0R2MDM1R181WlVCSmlWSXVXY2JaNWExSUhjV3p2VU1tZUlHQU5rWXM5WkJleHBlSEJRR0psbGhsRmdQQWFWdEVQSEFEQU5LTFdDZzVwTDVKYjl1N09UUWlGT0p2QQ?oc=5",
-      "fonte": "O GLOBO",
       "area": "trabalhista",
       "data": "2026-12-30"
     },
@@ -28,37 +56,9 @@
       "fonte": "Migalhas",
       "area": "trabalhista",
       "data": "2026-12-29"
-    },
-    {
-      "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subvenção de energia para pessoas de…",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3doRWN0MjBGTENsVGU1U3JXZnVTZ2RSdHgzYU1JZ1RseDh3Q3M5SHZzRFFVdEtRZElVdU9DSTF4ZzJ2RHoxRkh6NTBTNGlhYjV2UTk2UENoeDB2aG9pSm5rQ21Rc1FTZWdFSXZySEwteC15eEZMa25qU3VKM2pLN3lOWlM0ZGUtM2xYNFJyQXhtdF9WM1FNSHVacXR1c01UY0hORzY4ZTI0Z1ZNMGxiRHVvaHdtRWE2bml2VTZTMEhGN3Y4MWYyODNySTkwakd6eHZmeGM0MDVOSDE0?oc=5",
-      "fonte": "STF",
-      "area": "tributario-fiscal",
-      "data": "2026-12-28"
-    },
-    {
-      "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnBwaWNkYkZjdzRaal9XVzY2ejQybEwzdUNSQWl5RnlnMU1fbjE3M0lVamg5dXQ0ZGRFY3czMHVibEdRVEM5MlJKVGptMkZvby1HbkRNekd5LW55NW5mNmp5MjU3R2I1UXhOUTdRWkpscGwzeUZ4MHBSWlh2b3JsQ01vbkRJLTROMUM2Zk1IeWZnYURyX0tKS3RLZHJaODJhV1NIRDRPQXphNXY5V3VpNTZPUDg?oc=5",
-      "fonte": "JOTA Info",
-      "area": "tributario-fiscal",
-      "data": "2026-12-28"
-    },
-    {
-      "titulo": "Pedidos de benefícios do INSS caem 55,5% no ano em SP",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLXFRNl9uUVZoM1o0aDlfcWhKckVMcFI5ZW1KcVJ5RWtydENCZjB2RzkxcHItcENzc2JFQnA3Vl9oak1OR3k0dmwtSW92Q0JqSmFwZmRuT185N2R5bDFUa2xyTkZtNzY5aDExV29reTMzT2M5TXBqeXdQYVJkMXZndGdmaWI?oc=5",
-      "fonte": "Folha do ABC",
-      "area": "previdenciario",
-      "data": "2026-12-24"
-    },
-    {
-      "titulo": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVNBX2ZsLXpFWmpVd1JNbXVXNjNxMHh5eWpSX2hSVk9STWRTMF9lVzQyNUNGTmxnVlVielN4NFlHOG1jYVYwU0E3TnhlQTZ3bTI1VTdqb05XTlhRM2g0dkI1RktUOHhFRGw1REpWYVBNMmhrMlEzOXZEcjFjWV9va0V6NHp4SFZMUGxxSWVtSTVVQnlfbWxNUVIzR0h3UElyVndHdUxBVUV4TnlnMGc?oc=5",
-      "fonte": "Portal da Câmara dos Deputados",
-      "area": "previdenciario",
-      "data": "2026-12-18"
     }
   ],
-  "gerado_em": "2027-01-01T05:01:48-03:00",
+  "gerado_em": "2027-01-01T08:02:56-03:00",
   "clima": {
     "cidade": "São Paulo",
     "data": "2027-01-01",
