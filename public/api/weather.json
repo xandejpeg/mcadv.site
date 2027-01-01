@@ -1,13 +1,13 @@
 {
-  "gerado_em": "2026-12-31T05:01:41-03:00",
+  "gerado_em": "2027-01-01T05:01:48-03:00",
   "versao": 1,
   "cidade": "São Paulo",
-  "data": "2026-12-31",
-  "data_extenso": "quinta, 31 de dezembro de 2026",
-  "temp_atual": 24,
-  "min": 24,
-  "max": 38,
+  "data": "2027-01-01",
+  "data_extenso": "sexta, 1 de janeiro de 2027",
+  "temp_atual": 23,
+  "min": 23,
+  "max": 34,
   "condicao": "trovoada",
-  "prob_chuva": 69,
-  "texto": "São Paulo · quinta, 31 de dezembro de 2026 · 24°C, trovoada · mín 24° / máx 38°"
+  "prob_chuva": 100,
+  "texto": "São Paulo · sexta, 1 de janeiro de 2027 · 23°C, trovoada · mín 23° / máx 34°"
 }
