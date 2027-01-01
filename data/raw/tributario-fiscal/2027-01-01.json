@@ -1,0 +1,367 @@
+{
+  "area": "tributario-fiscal",
+  "gerado_em": "2027-01-01T06:11:53-03:00",
+  "periodo_de": "2026-12-25",
+  "periodo_ate": "2027-01-01",
+  "dias": 7,
+  "fontes_consultadas": [
+    {
+      "id": "google-news:tributario-fiscal:3",
+      "url": "https://news.google.com/rss/search?q=ICMS%20STF%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "status": "erro",
+      "erro": "HTTP 503",
+      "itens": 0
+    },
+    {
+      "id": "jota",
+      "url": "https://www.jota.info/feed",
+      "status": "ok",
+      "itens": 25
+    },
+    {
+      "id": "google-news:tributario-fiscal:0",
+      "url": "https://news.google.com/rss/search?q=reforma%20tribut%C3%A1ria%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "status": "erro",
+      "erro": "HTTP 503",
+      "itens": 0
+    },
+    {
+      "id": "receita-federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "status": "ok",
+      "itens": 0
+    },
+    {
+      "id": "google-news:tributario-fiscal:2",
+      "url": "https://news.google.com/rss/search?q=CARF%20decis%C3%A3o%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "status": "erro",
+      "erro": "HTTP 503",
+      "itens": 0
+    },
+    {
+      "id": "google-news:tributario-fiscal:4",
+      "url": "https://news.google.com/rss/search?q=IBS%20CBS%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "status": "erro",
+      "erro": "HTTP 503",
+      "itens": 0
+    },
+    {
+      "id": "google-news:tributario-fiscal:1",
+      "url": "https://news.google.com/rss/search?q=Receita%20Federal%20autua%C3%A7%C3%A3o%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "status": "erro",
+      "erro": "HTTP 503",
+      "itens": 0
+    },
+    {
+      "id": "google-news:tributario-fiscal:5",
+      "url": "https://news.google.com/rss/search?q=cr%C3%A9dito%20PIS%20COFINS%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "status": "erro",
+      "erro": "HTTP 503",
+      "itens": 0
+    }
+  ],
+  "total_coletado": 25,
+  "total_unico": 25,
+  "itens": [
+    {
+      "id": "0d691e8f5c2ec6fd94b20e0f4c21c8cfae321a24",
+      "titulo": "Quem vai pagar a IA dos escritórios jurídicos em 2027",
+      "resumo": "Com só 23% medindo o retorno da inteligência artificial, operação invisível ao cliente pode financiar a transição",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2027-01-01T08:30:44.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/quem-vai-pagar-a-ia-dos-escritorios-juridicos-em-2027",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/quem-vai-pagar-a-ia-dos-escritorios-juridicos-em-2027",
+      "query": null
+    },
+    {
+      "id": "f2d1fc7871d410d455f35c10916a7b56d2588148",
+      "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+      "resumo": "Os caminhos para desoneração dos créditos de carbono",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2027-01-01T08:20:11.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+      "query": null
+    },
+    {
+      "id": "98cfc744f6560992399da2a32061cc82cff9a009",
+      "titulo": "Economia digital: o maior risco é ficar para trás",
+      "resumo": "Enquanto o debate mira os riscos da IA, Brasil arrisca ficar fora das cadeias globais de inovação",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2027-01-01T08:10:31.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/economia-digital-o-maior-risco-e-ficar-para-tras",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/economia-digital-o-maior-risco-e-ficar-para-tras",
+      "query": null
+    },
+    {
+      "id": "f729b9f19fbc09fae60eb453af4ca5967541e0d3",
+      "titulo": "O Tema 1.396 do STJ e o risco de um pedágio processual ao consumidor",
+      "resumo": "Corte Especial debate se o consumidor deve comprovar tentativa extrajudicial antes de acionar o Judiciário",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2027-01-01T08:00:46.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-tema-1-396-do-stj-e-o-risco-de-um-pedagio-processual-ao-consumidor",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/o-tema-1-396-do-stj-e-o-risco-de-um-pedagio-processual-ao-consumidor",
+      "query": null
+    },
+    {
+      "id": "93043ad2cc76beb00b8513da5ee29424884c7253",
+      "titulo": "Quem é Gleisi Hoffmann, escolhida por Lula para Ministério do Desenvolvimento Social",
+      "resumo": "Derrotada na disputa ao Senado e recém-saída de tratamento contra tumor no intestino, deputada volta à Esplanada em pasta responsável pelo Bolsa Família",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T20:31:40.000Z",
+      "url": "https://www.jota.info/executivo/quem-e-gleisi-hoffmann-escolhida-por-lula-para-ministerio-do-desenvolvimento-social",
+      "url_canonica": "https://www.jota.info/executivo/quem-e-gleisi-hoffmann-escolhida-por-lula-para-ministerio-do-desenvolvimento-social",
+      "query": null
+    },
+    {
+      "id": "4d2bc5e19372b30b8a45cc8829a17f454a8aea2c",
+      "titulo": "Fachin prega ‘choque republicano’ e foco na contenção de poderes em mensagem de fim de ano",
+      "resumo": "Presidente do STF diz que reforma do Judiciário deve atender população e que confiança na Justiça depende da conduta dos magistrados",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T18:58:56.000Z",
+      "url": "https://www.jota.info/stf/do-supremo/fachin-prega-choque-republicano-e-foco-na-contencao-de-poderes-em-mensagem-de-fim-de-ano",
+      "url_canonica": "https://www.jota.info/stf/do-supremo/fachin-prega-choque-republicano-e-foco-na-contencao-de-poderes-em-mensagem-de-fim-de-ano",
+      "query": null
+    },
+    {
+      "id": "acd3490ba3eefded587d4642f99546945d5820c9",
+      "titulo": "Quem é Moses Rodrigues, deputado federal que irá assumir o Ministério do Turismo de Lula",
+      "resumo": "Nomeação mantém o espaço do União Brasil na Esplanada, mesmo após turbulências na relação com o Planalto",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T18:25:46.000Z",
+      "url": "https://www.jota.info/executivo/quem-e-moses-rodrigues-deputado-federal-que-ira-assumir-o-ministerio-do-turismo-de-lula",
+      "url_canonica": "https://www.jota.info/executivo/quem-e-moses-rodrigues-deputado-federal-que-ira-assumir-o-ministerio-do-turismo-de-lula",
+      "query": null
+    },
+    {
+      "id": "6e96c36833f1d2e784b28735608a61b721ccf275",
+      "titulo": "Quem é Aguinaldo Ribeiro, escolhido para comandar o MDIC no Lula 4",
+      "resumo": "Deputado do PP-PB foi ministro das Cidades no governo Dilma, líder de Michel Temer na Câmara e relator da reforma tributária e do PL da IA",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T17:00:00.000Z",
+      "url": "https://www.jota.info/executivo/quem-e-aguinaldo-ribeiro-escolhido-para-comandar-o-mdic-no-lula-4",
+      "url_canonica": "https://www.jota.info/executivo/quem-e-aguinaldo-ribeiro-escolhido-para-comandar-o-mdic-no-lula-4",
+      "query": null
+    },
+    {
+      "id": "cffca193cadad2b03373c59cd46e899678d608f5",
+      "titulo": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária no Lula 4",
+      "resumo": "Com trajetória em uma família de políticos cearenses, parlamentar do PSD tem atuação no setor agropecuário",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T15:00:06.000Z",
+      "url": "https://www.jota.info/executivo/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria-no-lula-4",
+      "url_canonica": "https://www.jota.info/executivo/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria-no-lula-4",
+      "query": null
+    },
+    {
+      "id": "dd258fcdcdd5e277decebab3f71ac3f7ae86975c",
+      "titulo": "TJSP condena Booking e Gol por viagem com trecho inexistente para Fernando de Noronha perto do Réveillon",
+      "resumo": "Tribunal também manteve multa aplicada à aérea por litigância de má-fé e empresas terão de indenizar casal por danos materiais e morais",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T13:20:48.000Z",
+      "url": "https://www.jota.info/justica/tjsp-condena-booking-e-gol-por-venda-de-trecho-inexistente-para-fernando-de-noronha-proximo-ao-reveillon",
+      "url_canonica": "https://www.jota.info/justica/tjsp-condena-booking-e-gol-por-venda-de-trecho-inexistente-para-fernando-de-noronha-proximo-ao-reveillon",
+      "query": null
+    },
+    {
+      "id": "adaff7239dd6e60370ce5b812eb2db5b0a2ce8c4",
+      "titulo": "CNJ abre primeiro procedimento para apurar fraude em precatório e suspende R$ 1,2 bi",
+      "resumo": "Decisão do ministro Edson Fachin atende pedido da AGU, que apontou expedição antes do encerramento do processo",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T12:34:54.000Z",
+      "url": "https://www.jota.info/justica/cnj-abre-primeiro-procedimento-para-apurar-fraude-em-precatorio-e-suspende-r-12-bi",
+      "url_canonica": "https://www.jota.info/justica/cnj-abre-primeiro-procedimento-para-apurar-fraude-em-precatorio-e-suspende-r-12-bi",
+      "query": null
+    },
+    {
+      "id": "ba105913272e0075b6333b7c42407b95a466412f",
+      "titulo": "Quem é João Campos, novo ministro da Ciência, Tecnologia e Inovação",
+      "resumo": "O presidente do PSB e ex-prefeito de Recife foi confirmado por Lula nesta quarta-feira (30/12)",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T12:28:10.000Z",
+      "url": "https://www.jota.info/executivo/quem-e-joao-campos-novo-ministro-da-ciencia-tecnologia-e-inovacao",
+      "url_canonica": "https://www.jota.info/executivo/quem-e-joao-campos-novo-ministro-da-ciencia-tecnologia-e-inovacao",
+      "query": null
+    },
+    {
+      "id": "2aa6bd6a88e39cfa63f12b4aa25c3f41cc72870a",
+      "titulo": "Quem passará a faixa presidencial para Lula?",
+      "resumo": "Sem antecessor, Lula pode receber das mãos de representantes da sociedade, como em 2023, ou subir a rampa já vestindo a faixa",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T12:25:02.000Z",
+      "url": "https://www.jota.info/executivo/quem-passara-a-faixa-presidencial-para-lula",
+      "url_canonica": "https://www.jota.info/executivo/quem-passara-a-faixa-presidencial-para-lula",
+      "query": null
+    },
+    {
+      "id": "52526e9a190abf1e9ce7060f793ab0076c4e31fb",
+      "titulo": "Lula inicia quarto mandato com recalibragem da política externa brasileira",
+      "resumo": "A ideia é reagir de forma firme e pragmática, dentro da letra da lei e das convenções internacionais, evitando os arroubos",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T10:30:21.000Z",
+      "url": "https://www.jota.info/executivo/lula-inicia-quarto-mandato-com-recalibragem-da-politica-externa-brasileira",
+      "url_canonica": "https://www.jota.info/executivo/lula-inicia-quarto-mandato-com-recalibragem-da-politica-externa-brasileira",
+      "query": null
+    },
+    {
+      "id": "75951e7ec5212a7ca053ef1a745f7560ffea974c",
+      "titulo": "O apocalipse tributário",
+      "resumo": "O que os acontecimentos de dezembro de 2026 revelam sobre o futuro do sistema tributário brasileiro",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T10:00:18.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/o-apocalipse-tributario",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/o-apocalipse-tributario",
+      "query": null
+    },
+    {
+      "id": "d18996f28dd9abde0001654ba992b3afcd9cab34",
+      "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
+      "resumo": "Em decisão favorável à Petrobras, conselho conclui que pagamento foi não habitual e sem vinculação ao salário",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T09:02:32.000Z",
+      "url": "https://www.jota.info/tributos/carf-afasta-contribuicao-previdenciaria-sobre-abono-por-adesao-a-plano-de-carreira",
+      "url_canonica": "https://www.jota.info/tributos/carf-afasta-contribuicao-previdenciaria-sobre-abono-por-adesao-a-plano-de-carreira",
+      "query": null
+    },
+    {
+      "id": "175e5f4ca0ab261e048df2ce6559552a9d05b6a6",
+      "titulo": "Cessão de precatórios e colaboração notarial",
+      "resumo": "Nova resolução do CNJ exige escritura pública nas cessões e reforça o papel do tabelião no controle de fraudes",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T08:30:42.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/cessao-de-precatorios-e-colaboracao-notarial",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/cessao-de-precatorios-e-colaboracao-notarial",
+      "query": null
+    },
+    {
+      "id": "7798a75f9211e4ae50aa58238d7097b0d287b619",
+      "titulo": "Que internet a América Latina está criando para suas crianças?",
+      "resumo": "Estudo da Derechos Digitales mapeia, em 11 países, leis e propostas para proteger crianças e adolescentes",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T08:20:09.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/que-internet-a-america-latina-esta-criando-para-suas-criancas",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/que-internet-a-america-latina-esta-criando-para-suas-criancas",
+      "query": null
+    },
+    {
+      "id": "f9532a85475e5b0cd537a6dc32d545dfc1e5ab92",
+      "titulo": "Asseguração: quando uma declaração passa a ser informação confiável?",
+      "resumo": "Como a verificação independente transforma compromissos ambientais e sociais em dados confiáveis",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T08:10:58.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/asseguracao-quando-uma-declaracao-passa-a-ser-informacao-confiavel",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/asseguracao-quando-uma-declaracao-passa-a-ser-informacao-confiavel",
+      "query": null
+    },
+    {
+      "id": "e0230552d37b7a135c53768b0ced7d435b026a2d",
+      "titulo": "O Sistema S também é da saúde. Só esqueceram de avisar",
+      "resumo": "Faz pouco sentido que o setor de saúde siga entregando R$ 1,2 bilhão por ano a uma estrutura onde não tem assento nem informação",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-31T08:00:34.000Z",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-sistema-s-tambem-e-da-saude-so-esqueceram-de-avisar",
+      "url_canonica": "https://www.jota.info/opiniao-e-analise/artigos/o-sistema-s-tambem-e-da-saude-so-esqueceram-de-avisar",
+      "query": null
+    },
+    {
+      "id": "9e4e701c823c313d897fe2a79abdb8a246f3dc96",
+      "titulo": "Confirmação de Viana encerra disputa acirrada pelo comando do MMA; Marina fica fora da Esplanada",
+      "resumo": "Petista comandará o Meio Ambiente após ter enfrentado resistências de seu próprio partido e do grupo da ex-ministra",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-30T22:34:20.000Z",
+      "url": "https://www.jota.info/executivo/confirmacao-de-viana-encerra-disputa-acirrada-pelo-comando-do-mma-marina-fica-fora-da-esplanada",
+      "url_canonica": "https://www.jota.info/executivo/confirmacao-de-viana-encerra-disputa-acirrada-pelo-comando-do-mma-marina-fica-fora-da-esplanada",
+      "query": null
+    },
+    {
+      "id": "3a939cc28fd4ead4bae67dddd7a49cc8fab959c8",
+      "titulo": "Planalto anuncia novos ministros e fecha time para o Lula 4; veja quem são",
+      "resumo": "A partir do dia 5 de janeiro, a Esplanada contará com 41 ministérios, o maior número desde a redemocratização",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-30T22:23:22.000Z",
+      "url": "https://www.jota.info/executivo/planalto-anuncia-novos-ministros-e-fecha-time-para-o-lula-4",
+      "url_canonica": "https://www.jota.info/executivo/planalto-anuncia-novos-ministros-e-fecha-time-para-o-lula-4",
+      "query": null
+    },
+    {
+      "id": "9d9278c00534acca48811ac3df5abe8605aa5804",
+      "titulo": "Brasil tem o pior novembro para geração de empregos desde 2020, diz Caged",
+      "resumo": "País fechou 12.751 novos postos de trabalho formais; número é o resultado de 1.909.758 admissões e 1.922.509 desligamentos",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-30T20:19:32.000Z",
+      "url": "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged",
+      "url_canonica": "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged",
+      "query": null
+    },
+    {
+      "id": "5f2803b654fd9355a39a86e97d86b89c4f0322c0",
+      "titulo": "Moraes rejeita reduzir pena de Jair Bolsonaro após lei da dosimetria",
+      "resumo": "Pena do ex-presidente, atualmente em prisão domiciliar, em Brasília, foi mantida em 27 anos e 3 meses; defesa diz que irá recorrer",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-30T18:43:18.000Z",
+      "url": "https://www.jota.info/stf/do-supremo/moraes-rejeita-reduzir-pena-de-jair-bolsonaro-apos-lei-da-dosimetria",
+      "url_canonica": "https://www.jota.info/stf/do-supremo/moraes-rejeita-reduzir-pena-de-jair-bolsonaro-apos-lei-da-dosimetria",
+      "query": null
+    },
+    {
+      "id": "eae7244692a8d48e55bc9de8fa8a78674c958eeb",
+      "titulo": "AGU fixa regras para atuar em novo procedimento que avalia fraude em precatórios no CNJ",
+      "resumo": "Incidente deve ser fundamentado com ‘indícios concretos e individualizados’ de irregularidades",
+      "fonte": "jota.info",
+      "tipo_fonte": "especializado",
+      "peso_fonte": 0.8,
+      "data": "2026-12-30T17:00:14.000Z",
+      "url": "https://www.jota.info/executivo/agu-fixa-regras-para-atuar-em-novo-procedimento-que-avalia-fraude-em-precatorios-no-cnj",
+      "url_canonica": "https://www.jota.info/executivo/agu-fixa-regras-para-atuar-em-novo-procedimento-que-avalia-fraude-em-precatorios-no-cnj",
+      "query": null
+    }
+  ]
+}
