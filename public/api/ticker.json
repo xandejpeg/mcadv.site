@@ -58,16 +58,16 @@
       "data": "2026-12-29"
     }
   ],
-  "gerado_em": "2027-01-01T08:02:56-03:00",
+  "gerado_em": "2027-01-02T05:01:32-03:00",
   "clima": {
     "cidade": "São Paulo",
-    "data": "2027-01-01",
-    "data_extenso": "sexta, 1 de janeiro de 2027",
-    "temp_atual": 23,
-    "min": 23,
-    "max": 34,
-    "condicao": "trovoada",
-    "prob_chuva": 100,
-    "texto": "São Paulo · sexta, 1 de janeiro de 2027 · 23°C, trovoada · mín 23° / máx 34°"
+    "data": "2027-01-02",
+    "data_extenso": "sábado, 2 de janeiro de 2027",
+    "temp_atual": 21,
+    "min": 21,
+    "max": 31,
+    "condicao": "garoa fraca",
+    "prob_chuva": 91,
+    "texto": "São Paulo · sábado, 2 de janeiro de 2027 · 21°C, garoa fraca · mín 21° / máx 31°"
   }
 }
